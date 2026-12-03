@@ -1,0 +1,11 @@
+# Dépendances installées par npm : ne jamais les mettre dans le zip ni dans Git
+node_modules
+
+# Dossier produit par npm run build
+dist
+
+# Clé API personnelle : ne jamais la publier
+.env.local
+
+# Fichiers propres à l'éditeur WebStorm (ne pas versionner)
+.idea
